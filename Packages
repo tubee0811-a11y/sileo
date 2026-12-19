@@ -1,0 +1,31 @@
+Package: com.wynhud.carplay
+Name: WynHUD
+Description: Wyn speed and speed limit bubble on Google Maps CarPlay.
+Maintainer: WynHUD
+Author: WynHUD
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 0.3.0
+Installed-Size: 704
+Filename: ./com.wynhud.carplay_0.3.0_iphoneos-arm64.deb
+Size: 37104
+MD5sum: c5916580b6132faf2e01dda88075e27f
+SHA256: 1566fbc87483f8b6bd5d5efbb6dad3844ba60e09916dc17182f45c362d6a3872
+Icon: https://tubee0811-a11y.github.io/sileo/CydiaIcon.png
+
+Package: com.wynhud.carplay
+Name: WynHUD
+Description: Wyn speed and speed limit bubble on Google Maps CarPlay.
+Maintainer: WynHUD
+Author: WynHUD
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm
+Version: 0.3.0
+Installed-Size: 704
+Filename: ./com.wynhud.carplay_0.3.0_iphoneos-arm.deb
+Size: 37030
+MD5sum: 1c5c3b947b0597d5d7b9e7bb2c14378d
+SHA256: aa3138d374a85bc470bb1033a753a10228bf6f2aa104a410ef47ad96b4748725
+Icon: https://tubee0811-a11y.github.io/sileo/CydiaIcon.png
