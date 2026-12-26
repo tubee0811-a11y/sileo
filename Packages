@@ -1,3 +1,20 @@
+Package: com.roadduo.tweak
+Name: RoadDuo
+Description: CarPlay split screen for jailbroken iPhones, with a speed bubble from AI Maps, Vietmap Live or Wyn and Vietnamese voice commands and prompts. Based on CarAir by hongson117.
+Maintainer: RoadDuo
+Author: RoadDuo (based on CarAir by hongson117)
+Section: Tweaks
+Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.carair.tweak, com.anlai.omnicar, com.carplaypro.speed, com.neo.carplayduo
+Architecture: iphoneos-arm64
+Version: 1.0.19
+Installed-Size: 3204
+Filename: ./com.roadduo.tweak_1.0.19_iphoneos-arm64.deb
+Size: 653160
+MD5sum: 813bb25341bdb759a72704c11dd3ce6b
+SHA256: 317fe33469d30a4d7d8826abbadbaa18cebc7b055322340825f718d291f377a6
+Icon: https://sileo.carplayxehoi.store/RoadDuoIcon.png
+
 Package: com.wynhud.carplay
 Name: WynHUD
 Description: Wyn speed and speed limit bubble on Google Maps CarPlay.
