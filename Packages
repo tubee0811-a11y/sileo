@@ -1,6 +1,23 @@
 Package: com.roadduo.tweak
 Name: RoadDuo
-Description: CarPlay split screen for jailbroken iPhones, with a speed bubble from AI Maps, Vietmap Live or Wyn and Vietnamese voice commands and prompts. Based on CarAir by hongson117.
+Description: CarPlay split screen for jailbroken iPhones, with a speed bubble and voice search.
+Maintainer: RoadDuo
+Author: RoadDuo (based on CarAir by hongson117)
+Section: Tweaks
+Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.carair.tweak, com.anlai.omnicar, com.carplaypro.speed, com.neo.carplayduo
+Architecture: iphoneos-arm64
+Version: 1.0.35
+Installed-Size: 3596
+Filename: ./com.roadduo.tweak_1.0.35_iphoneos-arm64.deb
+Size: 760792
+MD5sum: 4fdf9f6fb163ec4f7244e89c2835fb85
+SHA256: def8650b76b4f2400ab52c3ce93985456c4e40c8dabc9331e0426292d3b05e17
+Icon: https://sileo.carplayxehoi.store/RoadDuoIcon.png
+
+Package: com.roadduo.tweak
+Name: RoadDuo
+Description: CarPlay split screen for jailbroken iPhones, with a speed bubble and voice search.
 Maintainer: RoadDuo
 Author: RoadDuo (based on CarAir by hongson117)
 Section: Tweaks
@@ -17,7 +34,7 @@ Icon: https://sileo.carplayxehoi.store/RoadDuoIcon.png
 
 Package: com.roadduo.tweak
 Name: RoadDuo
-Description: CarPlay split screen for jailbroken iPhones, with a speed bubble from AI Maps, Vietmap Live or Wyn and Vietnamese voice commands and prompts. Based on CarAir by hongson117.
+Description: CarPlay split screen for jailbroken iPhones, with a speed bubble and voice search.
 Maintainer: RoadDuo
 Author: RoadDuo (based on CarAir by hongson117)
 Section: Tweaks
@@ -34,7 +51,7 @@ Icon: https://sileo.carplayxehoi.store/RoadDuoIcon.png
 
 Package: com.roadduo.tweak
 Name: RoadDuo
-Description: CarPlay split screen for jailbroken iPhones, with a speed bubble from AI Maps, Vietmap Live or Wyn and Vietnamese voice commands and prompts. Based on CarAir by hongson117.
+Description: CarPlay split screen for jailbroken iPhones, with a speed bubble and voice search.
 Maintainer: RoadDuo
 Author: RoadDuo (based on CarAir by hongson117)
 Section: Tweaks
@@ -51,7 +68,7 @@ Icon: https://sileo.carplayxehoi.store/RoadDuoIcon.png
 
 Package: com.roadduo.tweak
 Name: RoadDuo
-Description: CarPlay split screen for jailbroken iPhones, with a speed bubble from AI Maps, Vietmap Live or Wyn and Vietnamese voice commands and prompts. Based on CarAir by hongson117.
+Description: CarPlay split screen for jailbroken iPhones, with a speed bubble and voice search.
 Maintainer: RoadDuo
 Author: RoadDuo (based on CarAir by hongson117)
 Section: Tweaks
