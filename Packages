@@ -2,7 +2,24 @@ Package: com.roadduo.tweak
 Name: RoadDuo
 Description: CarPlay split screen for jailbroken iPhones, with a speed bubble and voice search.
 Maintainer: RoadDuo
-Author: RoadDuo (based on CarAir by hongson117)
+Author: RoadDuo Vietnamese
+Section: Tweaks
+Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.carair.tweak, com.anlai.omnicar, com.carplaypro.speed, com.neo.carplayduo
+Architecture: iphoneos-arm64
+Version: 1.0.44
+Installed-Size: 3960
+Filename: ./com.roadduo.tweak_1.0.44_iphoneos-arm64.deb
+Size: 836080
+MD5sum: 52f9fc31da4d2e4feb90be3a82448c1c
+SHA256: aae0713b84296ac4daf21059d642298a9943b2c58c545eabb2458c7c9d5d062b
+Icon: https://sileo.carplayxehoi.store/RoadDuoIcon.png
+
+Package: com.roadduo.tweak
+Name: RoadDuo
+Description: CarPlay split screen for jailbroken iPhones, with a speed bubble and voice search.
+Maintainer: RoadDuo
+Author: RoadDuo Vietnamese
 Section: Tweaks
 Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
 Conflicts: com.carair.tweak, com.anlai.omnicar, com.carplaypro.speed, com.neo.carplayduo
@@ -19,7 +36,7 @@ Package: com.roadduo.tweak
 Name: RoadDuo
 Description: CarPlay split screen for jailbroken iPhones, with a speed bubble and voice search.
 Maintainer: RoadDuo
-Author: RoadDuo (based on CarAir by hongson117)
+Author: RoadDuo Vietnamese
 Section: Tweaks
 Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
 Conflicts: com.carair.tweak, com.anlai.omnicar, com.carplaypro.speed, com.neo.carplayduo
@@ -36,7 +53,7 @@ Package: com.roadduo.tweak
 Name: RoadDuo
 Description: CarPlay split screen for jailbroken iPhones, with a speed bubble and voice search.
 Maintainer: RoadDuo
-Author: RoadDuo (based on CarAir by hongson117)
+Author: RoadDuo Vietnamese
 Section: Tweaks
 Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
 Conflicts: com.carair.tweak, com.anlai.omnicar, com.carplaypro.speed, com.neo.carplayduo
@@ -53,7 +70,7 @@ Package: com.roadduo.tweak
 Name: RoadDuo
 Description: CarPlay split screen for jailbroken iPhones, with a speed bubble and voice search.
 Maintainer: RoadDuo
-Author: RoadDuo (based on CarAir by hongson117)
+Author: RoadDuo Vietnamese
 Section: Tweaks
 Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
 Conflicts: com.carair.tweak, com.anlai.omnicar, com.carplaypro.speed, com.neo.carplayduo
@@ -70,7 +87,7 @@ Package: com.roadduo.tweak
 Name: RoadDuo
 Description: CarPlay split screen for jailbroken iPhones, with a speed bubble and voice search.
 Maintainer: RoadDuo
-Author: RoadDuo (based on CarAir by hongson117)
+Author: RoadDuo Vietnamese
 Section: Tweaks
 Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
 Conflicts: com.carair.tweak, com.anlai.omnicar, com.carplaypro.speed, com.neo.carplayduo
