@@ -7,6 +7,23 @@ Section: Tweaks
 Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
 Conflicts: com.carair.tweak, com.anlai.omnicar, com.carplaypro.speed, com.neo.carplayduo
 Architecture: iphoneos-arm64
+Version: 1.0.59
+Installed-Size: 4316
+Filename: ./com.roadduo.tweak_1.0.59_iphoneos-arm64.deb
+Size: 907898
+MD5sum: 3e612e84b3a515c2948e2a3c8dbe4724
+SHA256: 4d6208ff172edb8b3f820d3ae11a5c7302c4aedf4f0c2c20d59f51487ec9edc5
+Icon: https://sileo.carplayxehoi.store/RoadDuoIcon.png
+
+Package: com.roadduo.tweak
+Name: RoadDuo
+Description: CarPlay split screen for jailbroken iPhones, with a speed bubble and voice search.
+Maintainer: RoadDuo
+Author: RoadDuo Vietnamese
+Section: Tweaks
+Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.carair.tweak, com.anlai.omnicar, com.carplaypro.speed, com.neo.carplayduo
+Architecture: iphoneos-arm64
 Version: 1.0.58
 Installed-Size: 4300
 Filename: ./com.roadduo.tweak_1.0.58_iphoneos-arm64.deb
